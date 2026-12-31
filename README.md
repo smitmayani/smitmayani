@@ -24,6 +24,10 @@ Data analyst in Munich working with SQL, dbt, Snowflake, Tableau and Power BI. I
 - **BI:** Tableau, Power BI, DAX, Power Query, KPI design
 - **Programming and tools:** Python, Google Apps Script, Git, Docker, AWS (S3, Athena)
 
+## Certificates
+
+- [Data Engineering Professional Certificate by Snowflake](https://www.linkedin.com/learning/certificates/305b516d3d6c1cb2a39c0f603e201218295b50e9e6cbe1351d8f54c4dd5fd752), LinkedIn Learning, July 2026
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/smitmayani/) · [Portfolio](https://smitmayani.github.io/) · [smitmayani123@gmail.com](mailto:smitmayani123@gmail.com)
