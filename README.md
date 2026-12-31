@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Smit Mayani
 
-<!--
-**smitmayani/smitmayani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst in Munich working with SQL, dbt, Snowflake, Tableau and Power BI. I'm a Working Student / Intern in Data Engineering & Operations Analytics at Westwing, where I build dbt pipelines and logistics KPI dashboards. My M.Sc. is in Data Analytics (Berlin School of Business & Innovation, 2024–2026).
 
-Here are some ideas to get you started:
+**Open to junior Data Analyst, BI Analyst and Analytics Engineer roles in Germany.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it shows | Tools |
+|---|---|---|
+| [SQL data warehouse](https://github.com/smitmayani/sql-data-warehouse) | CRM and ERP files turned into a star schema, with data quality checks | SQL Server, T-SQL |
+| [Telecom database](https://github.com/smitmayani/SQL-Telecom-Schema) | Nine-table schema with billing, usage and network queries | MySQL |
+| [Sales dashboard](https://github.com/smitmayani/Tableau_Sales_Dashboard) | Revenue, margin, targets and regional performance | Tableau |
+| [HR attrition dashboard](https://github.com/smitmayani/Tableau_HR_Dashboard) | Who leaves, and how overtime and job role relate to it | Tableau |
+
+## Skills
+
+- **Data modelling and SQL:** dbt, Snowflake, BigQuery, MySQL, star schemas, ETL pipelines
+- **BI:** Tableau, Power BI, DAX, Power Query, KPI design
+- **Programming and tools:** Python, Google Apps Script, Git, Docker, AWS (S3, Athena)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/smitmayani/) · [Portfolio](https://smitmayani.github.io/) · [smitmayani123@gmail.com](mailto:smitmayani123@gmail.com)
